@@ -1,0 +1,19 @@
+from abc import ABC, abstractmethod
+
+# Clase abstracta
+class Vehiculo(ABC):
+    def __init__(self, marca):
+        self.marca = marca
+
+    @abstractmethod
+    def arrancar(self):
+        pass
+
+# Clase hija
+class Auto(Vehiculo):
+    def arrancar(self):
+        return f"El auto {self.marca} está arrancando 🚗"
+
+# Objeto
+auto1 = Auto("Toyota")
+print(auto1.arrancar())
